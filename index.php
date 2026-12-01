@@ -7,8 +7,12 @@ include('header.php');
 
 ?>
 
-<section class="hero">
+<section class="hero"> 
+    <!-- display: grid;
+    grid-template-columns: calc(100% - 30px);
+    justify-content: center; -->
     <a href= "#intro" class="scroll-arrow" aria-label="scroll naar introductie">&darr;</a>
+<div class= "container">   
     <div class= "hero-content">
         <h1>Roy Biesheuvel</h1>
         <h2>Webdeveloper in opleiding</h2>
@@ -18,6 +22,7 @@ include('header.php');
         <a href="Mijn.projecten.php" class="projecten-knop">Bekijk mijn projecten</a>
 
         <a href="over.mij.php" class="over-mij-knop">lees meer over mij</a>
+        </div>
         </div>
     </div>
 </section>
@@ -80,8 +85,9 @@ include('header.php');
 
 
 <section class="container projecten">
-    <h2>Mijn projecten</h2>
-
+    <div class= "project-tekst">
+        <h2>Mijn projecten</h2>
+    </div>
         <div class="project-grid">
             <div class="project-card">
             <div class="project-image">
@@ -118,7 +124,6 @@ include('header.php');
              </div>
         </div>
 
-        </div>
 
     
 </section>

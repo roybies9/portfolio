@@ -2,6 +2,7 @@
   const afbeelding2 = document.querySelector(".afbeelding2");
   const afbeelding3 = document.querySelector(".afbeelding3");
   
+  if (window.innerWidth > 1000) {
  document.addEventListener("mousemove", function(event) {
 let x = (event.clientX - window.innerWidth / 2) * 0.02;
 let y = (event.clientY - window.innerHeight / 2) * 0.02;
@@ -18,3 +19,4 @@ let y3 = (event.clientY - window.innerHeight / 2) * 0.12;
 
     afbeelding3.style.transform = `translate(${x3}px, ${y3}px)`;
 });
+  }

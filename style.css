@@ -36,7 +36,7 @@ h1,h2,h3,h4{
 
  .hero-content{
     color:white;
-    margin-left:15%;
+    padding: 15px;
     max-width:600px;
  }
 
@@ -383,7 +383,8 @@ right:0;
 
 .intro-tekst,
 .intro-foto{
-width: 49%;
+flex:1;
+padding:15px;
 }
 
 .coding-window{
@@ -441,12 +442,10 @@ width: 49%;
 
 .project-grid {
     display: flex;
-    gap: 24px;
-    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    gap: 20px;
+    padding:15px;
+    flex-wrap: wrap;
 }
-
-
 
 .project-card {
     background-color: #FFFFFF;
@@ -457,6 +456,8 @@ width: 49%;
     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     overflow:hidden;
+
+    flex-basis: calc((100% - 40px) / 3);
 }
 
 .project-card:hover{
@@ -524,6 +525,9 @@ width: 49%;
     margin: 0;
 }
 
+.project-tekst{
+    padding:15px;
+}
 
 
 
@@ -565,13 +569,39 @@ footer h4{
 }
 
 
-
-
-
-
-
 @media screen and (max-width: 1600px) {
    .container{
         width: 100%;
     }
+}
+
+
+
+@media screen and (max-width: 767px) {
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .afbeelding2 {
+        right:0;
+        top:unset;
+           z-index:10;
+    }
+    .content{
+        flex-direction: column;
+    }
+
+    .afbeelding3 {
+        top:unset;
+        right:110px;
+        bottom:20px;
+     
+    }
+    
+    .project-grid{
+        flex-direction: column;
+        padding: 15px;
+    }
+
 }
