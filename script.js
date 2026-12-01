@@ -2,7 +2,7 @@
   const afbeelding2 = document.querySelector(".afbeelding2");
   const afbeelding3 = document.querySelector(".afbeelding3");
   
-  if (window.innerWidth > 1000) {
+ if (window.innerWidth > 1000 && afbeelding && afbeelding2 && afbeelding3) {
  document.addEventListener("mousemove", function(event) {
 let x = (event.clientX - window.innerWidth / 2) * 0.02;
 let y = (event.clientY - window.innerHeight / 2) * 0.02;

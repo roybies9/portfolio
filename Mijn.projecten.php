@@ -14,6 +14,7 @@ include('header.php');
             <li></li>
 
         </ul>
+        <img class= "portfolio-img" src="img7.jpg.png">
     </div>
 
 
