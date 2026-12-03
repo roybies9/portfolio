@@ -60,11 +60,12 @@ h1,h2,h3,h4{
     position: relative;
  }
 
-.container{
-    width: 1600px;
+.container {
+    width: 100%;
+    max-width: 1600px;
     margin: 0 auto;
+    box-sizing: border-box;
 }
-
 .header{
     background-color: var(--primary-color);
     border-radius:10px;
@@ -341,7 +342,7 @@ right:0;
     right:-100px;
     border-radius: 12px;
     border-left: 4px solid var(--primary-color);
-  display: flex;
+    display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 6px;
@@ -402,7 +403,7 @@ right:0;
 }
 
 .rechts2{
-        font-size: 22px;
+    font-size: 22px;
     line-height: 1.6;
     margin-left:auto;
 }
@@ -422,8 +423,8 @@ right:0;
 
 .intro-tekst,
 .intro-foto{
-flex:1;
-padding:15px;
+    flex:1;
+    padding:15px;
 }
 
 .coding-window{
@@ -544,12 +545,12 @@ padding:15px;
     border-radius: 12px;
     background-color: white;
     display:block;
-       border: 1px solid #e5e7eb;
+    border: 1px solid #e5e7eb;
     border-left: 4px solid var(--primary-color);
-     padding: 25px;
-     margin-bottom: 30px;
-     position: relative;
-     box-sizing: border-box;
+    padding: 25px;
+    margin-bottom: 30px;
+    position: relative;
+    box-sizing: border-box;
 }
 
 
@@ -557,8 +558,8 @@ padding:15px;
 .project-header {
     display: flex;
     gap: 15px;
-   align-items: center;
-   margin-top: 10px;
+    align-items: center;
+    margin-top: 10px;
 }
 
 .project-header h1 {
@@ -575,9 +576,9 @@ padding:15px;
     color:white;
     display:flex;
     align-items: center;
-    gap: 600px;
+    gap: 15px;
+    justify-content: space-between;
     padding:15px;
-    justify-content:center;
     box-sizing: border-box;
     margin-bottom: 25px;
 }
@@ -592,8 +593,8 @@ padding:15px;
 }
 
 footer{
-     background-color: var(--primary-color);
-     padding:0 15px;
+    background-color: var(--primary-color);
+    padding:0 15px;
 }
 footer .footer{
     display: flex;
@@ -626,11 +627,7 @@ footer h4{
 }
 
 
-@media screen and (max-width: 1600px) {
-   .container{
-        width: 100%;
-    }
-}
+
 
 
 
@@ -661,4 +658,35 @@ footer h4{
         padding: 15px;
     }
 
+    .content .links,
+.content .rechts,
+.content .rechts2,
+.content .links3 {
+    width: 100%;
+}
+
+.middenstuk h3 {
+    font-size: 14px;
+}
+
+.logo {
+    height: 50px;
+}
+
+.header nav > ul > li {
+    padding: 10px 12px;
+}
+
+.header {
+    padding: 0 10px;
+}
+
+.grid {
+    width: 100%;
+     height: 350px;
+}
+
+.content.container {
+    padding: 0 15px;
+}
 }
